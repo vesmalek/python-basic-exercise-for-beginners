@@ -3,12 +3,16 @@
 def calculator(num1, num2):
     product = num1 * num2
     if product <= 1000:
-        return product
+        print(f"Product: {product}")
     else:
-        return num1 + num2
-    
-print(f"Case 01: {calculator(10, 15)}")
-print(f"Case 02: {calculator(225, 40)}")
+        print(f"Sum: {num1 + num2}")
+        return 
+
+print()
+num1 = int(input("Enter the first number: "))    
+num2 = int(input("Enter the second number: "))   
+
+calculator(num1, num2)
 
 # Exercise Purpose: Learn basic control flow and the use of if-else statements. Understand how code decisions change output based on a mathematical threshold.
 
