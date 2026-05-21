@@ -1,5 +1,15 @@
 # Practice Problem: Write a Python function that accepts two integer numbers. If the product of the two numbers is less than or equal to 1000, return their product; otherwise, return their sum.
 
+def calculator(num1, num2):
+    product = num1 * num2
+    if product <= 1000:
+        return product
+    else:
+        return num1 + num2
+    
+print(f"Case 01: {calculator(10, 15)}")
+print(f"Case 02: {calculator(225, 40)}")
+
 # Exercise Purpose: Learn basic control flow and the use of if-else statements. Understand how code decisions change output based on a mathematical threshold.
 
 # Given Input:
